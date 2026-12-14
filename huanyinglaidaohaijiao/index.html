@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角hijiao社区_海角hijiao社区最新动态_海角hijiao社区会员交流</title>
+<meta name="description" content="海角hijiao社区官方站点，聚焦海角hijiao社区的成员动态、话题栏目、活动资讯与会员成长体系，提供清晰导航与真实内容，欢迎了解与参与。">
+<meta name="keywords" content="海角hijiao社区,海角社区,hijiao社区,会员交流社区">
+<meta name="author" content="海角hijiao社区">
+<meta property="og:title" content="海角hijiao社区_海角hijiao社区最新动态_海角hijiao社区会员交流">
+<meta property="og:description" content="海角hijiao社区官方站点，聚焦成员动态、话题栏目、活动资讯与会员成长体系。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.hijiao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "海角hijiao社区",
+  "alternateName": "hijiao社区",
+  "url": "https://www.hijiao.example/",
+  "description": "海角hijiao社区是一个以成员交流、话题共建与活动组织为核心的线上社区平台。",
+  "sameAs": ["https://www.hijiao.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角hijiao社区",
+  "url": "https://www.hijiao.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hijiao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16232e;
+  --ink-2:#3b4c5a;
+  --ink-3:#6b7c8a;
+  --brand:#0f6b6b;
+  --brand-deep:#0a4f4f;
+  --brand-soft:#e6f2f1;
+  --accent:#e0763a;
+  --accent-soft:#fdf0e7;
+  --line:#dce6e9;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(15,50,60,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid rgba(224,118,58,.55);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(.9rem,3vw,1.6rem);}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.3px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#149a92);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-family:Georgia,serif;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+nav.mainnav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+nav.mainnav a.active{background:var(--brand);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 12% -10%,rgba(15,107,107,.16),transparent 60%),
+    radial-gradient(800px 500px at 95% 10%,rgba(224,118,58,.14),transparent 60%),
+    var(--bg);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(1.6rem,4vw,2.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:46ch;}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);flex-wrap:wrap;margin:1.4rem 0;}
+.hero-stats div strong{display:block;font-size:clamp(1.2rem,3vw,1.6rem);color:var(--brand-deep);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,107,107,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:var(--card);
+}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-3);padding:.6rem .9rem;border-top:1px solid var(--line);}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:62ch;margin-bottom:clamp(1.2rem,3vw,2rem);}
+.section-head p{color:var(--ink-2);}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:1.4px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;}
+
+/* features */
+.grid-cards{display:grid;gap:clamp(.9rem,2vw,1.3rem);grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdad8;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+.panel{
+  background:var(--brand-soft);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  border-left:4px solid var(--brand);margin-top:1.2rem;
+}
+.panel p{margin:0;color:var(--brand-deep);font-size:.95rem;}
+
+/* filter / news */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem;}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.searchbox{display:flex;gap:.5rem;align-items:center;}
+.searchbox input{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-size:.9rem;
+  min-width:min(240px,62vw);background:var(--card);color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,107,107,.14);}
+.searchbox button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:999px;
+  padding:.55rem 1.05rem;font-size:.88rem;font-weight:700;cursor:pointer;
+}
+.searchbox button:hover{background:var(--brand-deep);}
+.empty-tip{display:none;color:var(--ink-3);font-size:.92rem;padding:.8rem 0;}
+.news-grid{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.news{
+  display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;
+}
+.news:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.news .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft);}
+.news .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.news:hover .thumb img{transform:scale(1.05);}
+.news .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.news .meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;}
+.badge{background:var(--accent-soft);color:#b5571f;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;}
+.news h3{font-size:1.05rem;margin:0;}
+.news p{font-size:.92rem;color:var(--ink-2);margin:0;flex:1;}
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;padding-top:.2rem;}
+.act{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:var(--accent-soft);border-color:#f0c6a5;color:#b5571f;}
+.act.saved{background:var(--brand-soft);border-color:#a9d1cf;color:var(--brand-deep);}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px dashed var(--line);}
+.timeline .item{position:relative;padding-bottom:1.4rem;}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.05rem;}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 0;}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,2vw,1.3rem);}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.quote:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.quote blockquote{margin:0;font-size:.96rem;color:var(--ink-2);}
+.quote figcaption{font-size:.85rem;color:var(--brand-deep);font-weight:700;display:flex;align-items:center;gap:.6rem;}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#149a92,#0f6b6b);color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;flex:0 0 auto;}
+.avatar-info{border:none;background:none;color:var(--brand-deep);font-weight:700;cursor:pointer;font-size:.85rem;text-decoration:underline;padding:0;}
+
+/* faq */
+.faq{max-width:860px;}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s,box-shadow .2s;
+}
+details:hover{border-color:#bfdad8;}
+details[open]{border-color:var(--brand);box-shadow:0 8px 20px rgba(15,107,107,.08);}
+summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);line-height:1;}
+details[open] summary::after{content:"–";}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* join band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),#116b63 60%,#14857c);
+  color:#e9f4f3;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;}
+.band p{color:#cfe6e4;margin:0;}
+.band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.band .btn-primary:hover{background:#e9f4f3;color:var(--brand-deep);}
+.band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.band .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+
+/* footer */
+footer.site{background:#10202a;color:#a8bcc6;padding:clamp(2rem,4vw,2.8rem) 0 1rem;margin-top:1rem;}
+footer.site a{color:#cfe3e8;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:.98rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#13313a;color:#eaf5f5;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(9,26,32,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90;
+}
+.modal.show{display:flex;}
+.modal-card{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-card h3{color:var(--brand-deep);}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;
+}
+dialog{border:none;border-radius:18px;max-width:520px;width:min(92vw,520px);padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);}
+dialog::backdrop{background:rgba(9,26,32,.55);}
+dialog h3{color:var(--brand-deep);}
+dialog .btn{width:auto;}
+dialog .btn-block{width:100%;}
+dialog .field{margin-bottom:.8rem;}
+dialog label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-2);margin-bottom:.25rem;}
+dialog input,dialog textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:var(--bg);
+}
+dialog .err{color:#c0392b;font-size:.82rem;margin-top:.2rem;}
+
+/* back to top */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,107,107,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .quotes{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .news-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(15,50,60,.10);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:.2rem;}
+  nav.mainnav a{padding:.65rem .8rem;border-radius:10px;}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;}
+  .navbar{position:relative;}
+  .split{grid-template-columns:1fr;}
+  .band{grid-template-columns:1fr;text-align:left;}
+  .news-grid{grid-template-columns:1fr;}
+  .quotes{grid-template-columns:1fr;}
+  .toolbar{align-items:stretch;}
+  .searchbox input{min-width:0;flex:1;}
+  .searchbox{width:100%;}
+}
+@media (max-width:560px){
+  .grid-cards{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  body{font-size:.98rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="海角hijiao社区 首页">
+      <span class="mark" aria-hidden="true">H</span>
+      <span>海角hijiao社区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">社区概况</a></li>
+        <li><a href="#features">社区特色</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#timeline">成长历程</a></li>
+        <li><a href="#voices">成员之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">海角hijiao社区 · 成员共建线上家园</p>
+        <h1>欢迎来到<span>海角hijiao社区</span>，与志同道合的人一起交流成长</h1>
+        <p class="hero-lead">
+          海角hijiao社区是一个以真诚交流、内容共建和长期陪伴为核心的线上社区。这里没有喧闹的流量竞赛，只有愿意坐下来认真讨论的成员。
+          我们把「尊重、清晰、有温度」写进每一条社区规则，也把每一次活动、每一篇分享、每一个话题都当作社区成长的注脚。
+        </p>
+        <div class="hero-stats">
+          <div><strong>12.6万</strong><span>累计注册成员</span></div>
+          <div><strong>38</strong><span>常设话题栏目</span></div>
+          <div><strong>7×24</strong><span>内容巡查与响应</span></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#join">申请加入海角hijiao社区</a>
+          <a class="btn btn-ghost" href="#news">查看社区最新动态</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=70"
+             alt="海角hijiao社区成员围坐交流，讨论社区话题与活动方案的场景" width="1200" height="800" loading="eager">
+        <figcaption>海角hijiao社区线下交流日现场，成员围绕季度话题进行小组讨论。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">About Hijiao</p>
+        <h2>海角hijiao社区是什么</h2>
+        <p>
+          海角hijiao社区起步于一个朴素的愿望：让想在网络上认真说点话的人，有一处不被噪声淹没的地方。
+          经过多年打磨，今天的海角hijiao社区已经形成以「兴趣话题 + 成员互助 + 活动组织」三条主线并行的社区结构，
+          既有日常轻量的交流，也有周期性的深度主题讨论。
+        </p>
+        <p>
+          在海角hijiao社区，内容质量比发布速度更重要。我们把大量精力放在栏目设计、版规制定与内容巡查上，
+          让新人能快速找到入口，让老成员愿意留下痕迹。社区坚持人工审核与成员自治并行，
+          既不设置夸张的等级压迫，也不放任随意灌水。
+        </p>
+        <ul class="checklist">
+          <li>话题栏目按生活、职场、创作、技术、公益五类清晰归类，检索更直接。</li>
+          <li>成员可通过话题共建、活动组织、内容巡查等方式获得社区贡献值。</li>
+          <li>每月发布社区公示，公开活动支出、成员变动与规则调整说明。</li>
+          <li>对涉及隐私、版权与人身攻击的内容保持零容忍，处理流程可追溯。</li>
+        </ul>
+        <div class="panel">
+          <p>海角hijiao社区始终相信：一个社区的好坏，不取决于在线人数，而取决于人们是否愿意认真对待彼此。</p>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=70"
+             alt="海角hijiao社区工作台与话题卡片展示，体现社区内容组织的清晰结构" width="1000" height="700" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Community Features</p>
+        <h2>海角hijiao社区的四大特色</h2>
+        <p>我们不做堆砌功能的社区，只保留真正被成员用起来、并且愿意持续维护的部分。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>清晰的话题结构</h3>
+          <p>海角hijiao社区把话题拆分为常设栏目与周期活动两类，成员可以按兴趣订阅，首页只呈现你真正关心的内容流。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>成员共建机制</h3>
+          <p>栏目管理员与话题发起人均由成员担任，贡献值可兑换活动名额与社区周边，让参与感转化为可见的成长。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>温度优先运营</h3>
+          <p>社区团队与巡查成员坚持人工回复与个案处理，遇到争议问题先沟通再结论，避免简单粗暴的自动化处置。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>线上线下联动</h3>
+          <p>季度交流日、主题工作坊与公益协作项目，让海角hijiao社区的成员从屏幕里走出来，建立更真实的连接。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>透明的社区规则</h3>
+          <p>规则条文、处理记录与申诉通道全部公开可查，成员清楚知道边界在哪里，也知道违规之后会发生什么。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>持续的内容沉淀</h3>
+          <p>优质讨论会被整理成专题档案，长期可检索、可引用，让一次交流的价值不止停留在发布的那一天。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Latest Updates</p>
+        <h2>海角hijiao社区最新动态</h2>
+        <p>社区公告、栏目调整、活动招募与成员故事会在这里按时间更新，可按标签筛选或直接搜索关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="tablist" aria-label="动态标签筛选">
+          <button class="tag" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="tag" data-filter="公告" role="tab" aria-selected="false">公告</button>
+          <button class="tag" data-filter="活动" role="tab" aria-selected="false">活动</button>
+          <button class="tag" data-filter="栏目" role="tab" aria-selected="false">栏目</button>
+          <button class="tag" data-filter="故事" role="tab" aria-selected="false">故事</button>
+        </div>
+        <div class="searchbox">
+          <label class="skip" for="newsSearch">搜索社区动态</label>
+          <input id="newsSearch" type="search" placeholder="搜索动态关键词，如：工作坊">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news" data-cat="公告">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="海角hijiao社区季度规则公示资料的整理现场" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="badge">公告</span><time datetime="2026-12-01">2026-12-01</time></div>
+            <h3>海角hijiao社区第四季度规则公示发布</h3>
+            <p>本季度规则调整集中在评论引用规范与专题档案署名方式两部分，公示期为十四天，成员可通过站内通道提交意见。</p>
+            <div class="actions">
+              <button class="act like" data-count="128">👍 128</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="活动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="海角hijiao社区冬季主题工作坊的成员交流画面" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="badge">活动</span><time datetime="2026-11-26">2026-11-26</time></div>
+            <h3>冬季主题工作坊开放报名，聚焦长期内容维护</h3>
+            <p>本次工作坊围绕「长期维护一个社区栏目是什么体验」展开，由三位栏目管理员分享经验，名额四十人，报名需填写话题偏好。</p>
+            <div class="actions">
+              <button class="act like" data-count="94">👍 94</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="栏目">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="海角hijiao社区栏目结构梳理与专题档案整理桌面" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="badge">栏目</span><time datetime="2026-11-18">2026-11-18</time></div>
+            <h3>「生活笔记」栏目并入「日常观察」的说明</h3>
+            <p>为避免内容重叠，海角hijiao社区将「生活笔记」栏目并入「日常观察」，原有帖子全部保留并自动归类，历史链接不受影响。</p>
+            <div class="actions">
+              <button class="act like" data-count="61">👍 61</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="故事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="海角hijiao社区成员分享个人成长经历的合影" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="badge">故事</span><time datetime="2026-11-09">2026-11-09</time></div>
+            <h3>一位老成员的五年：从潜水者到栏目管理员</h3>
+            <p>成员阿彻讲述自己如何在海角hijiao社区从只看不说到主动组织话题，并把这套共建思路带回自己的工作团队。</p>
+            <div class="actions">
+              <button class="act like" data-count="207">👍 207</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="活动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="海角hijiao社区公益协作项目的志愿者讨论现场" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="badge">活动</span><time datetime="2026-10-28">2026-10-28</time></div>
+            <h3>社区公益协作项目完成第一阶段交接</h3>
+            <p>海角hijiao社区成员筹集的阅读角物资完成交付，共有五十七位成员参与，后续将按季度回访并公开使用情况。</p>
+            <div class="actions">
+              <button class="act like" data-count="156">👍 156</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-cat="公告">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="海角hijiao社区内容巡查与申诉流程的公开说明材料" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="badge">公告</span><time datetime="2026-10-15">2026-10-15</time></div>
+            <h3>新增申诉通道与处理时效说明</h3>
+            <p>针对被处理内容的争议，海角hijiao社区新增独立申诉入口，承诺五个工作日内给出书面结论并说明依据。</p>
+            <div class="actions">
+              <button class="act like" data-count="83">👍 83</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的动态，试试更换关键词或点击「全部」查看所有内容。</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Milestones</p>
+        <h2>海角hijiao社区的成长历程</h2>
+        <p>从一个不足百人的小圈子，到今天的成员共建社区，关键节点都记录在这里。</p>
+      </div>
+      <div class="timeline">
+        <article class="item">
+          <time datetime="2021-04">2021年4月</time>
+          <h3>社区雏形建立</h3>
+          <p>海角hijiao社区最初只是一个交换阅读笔记的小型讨论组，成员不足百人，全部依赖人工维护。</p>
+        </article>
+        <article class="item">
+          <time datetime="2022-09">2022年9月</time>
+          <h3>话题栏目体系成型</h3>
+          <p>确定五类常设栏目，引入栏目管理员机制，社区第一次实现成员自治的内容分类与巡整。</p>
+        </article>
+        <article class="item">
+          <time datetime="2023-11">2023年11月</time>
+          <h3>首届线下交流日</h3>
+          <p>三十余位成员首次线下见面，海角hijiao社区从单纯的线上讨论走向线上线下联动。</p>
+        </article>
+        <article class="item">
+          <time datetime="2025-06">2025年6月</time>
+          <h3>专题档案库上线</h3>
+          <p>优质讨论被系统整理为可检索的专题档案，社区内容开始具备长期沉淀与反复引用的价值。</p>
+        </article>
+        <article class="item">
+          <time datetime="2026-11">2026年11月</time>
+          <h3>成员规模突破十二万</h3>
+          <p>海角hijiao社区注册成员达到十二万，社区继续坚持人工审核与公开公示，节奏不改。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Member Voices</p>
+        <h2>成员眼中的海角hijiao社区</h2>
+        <p>以下评价来自社区成员的真实留言整理，点击姓名可查看该成员的社区信息。</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>“我来海角hijiao社区最早只是找资料，后来发现这里的人愿意把过程讲清楚，反而更有收获。”</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">沈</span>
+            <button class="avatar-info" data-member="沈一舟|日常观察栏目管理员，2022年加入，擅长整理长文讨论。">沈一舟</button>
+          </figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>“社区规则写得很具体，遇到问题知道找谁，也大概知道多久会有回复，这点比很多地方都让人安心。”</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">周</span>
+            <button class="avatar-info" data-member="周叶|公益协作项目协调人，2023年加入，负责活动排期与物料对接。">周叶</button>
+          </figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>“工作坊不是那种听完就散的分享，会留下记录、后续还会回访，感觉社区是在认真做事。”</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">林</span>
+            <button class="avatar-info" data-member="林知远|技术话题活跃成员，2024年加入，常参与专题档案校订。">林知远</button>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>关于海角hijiao社区的常见问题</h2>
+        <p>这些是成员在加入前后最常问到的问题，如果没有找到答案，可以走页面底部的投稿与反馈入口。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>加入海角hijiao社区需要付费吗？</summary>
+          <p>基础注册与日常交流不收取任何费用。部分线下工作坊与集体活动会按实际成本收取材料费，并且会在活动页提前公示明细，成员可自主选择是否参加。</p>
+        </details>
+        <details>
+          <summary>海角hijiao社区对新成员有什么要求？</summary>
+          <p>我们更看重交流意愿而非发言频率。新成员完成基础引导阅读、填写话题偏好后即可正常参与，社区会安排老成员进行为期两周的欢迎陪同，帮助新人熟悉栏目结构。</p>
+        </details>
+        <details>
+          <summary>社区如何处理违规内容？</summary>
+          <p>海角hijiao社区采用人工巡查与成员举报相结合的方式。涉及隐私泄露、版权侵权与人身攻击的内容会优先处理，处理结论会通过站内通道告知当事人，并提供申诉入口与书面依据说明。</p>
+        </details>
+        <details>
+          <summary>成为栏目管理员需要哪些条件？</summary>
+          <p>通常需要在目标栏目内有持续的内容贡献记录，并完成一次社区规则考核。管理员没有额外权限收益，主要职责是整理话题、协助新成员与参与季度公示。</p>
+        </details>
+        <details>
+          <summary>我可以在海角hijiao社区发布自己的原创内容吗？</summary>
+          <p>可以。社区鼓励原创分享，发布时请标注作者与授权方式，便于后续专题档案引用。涉及外部转载的内容需注明来源，避免版权纠纷。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>加入海角hijiao社区，成为共建者之一</h2>
+          <p>
+            我们相信社区不是运营出来的，而是成员一起做出来的。无论你是想安静地读、认真地写，还是想组织一场活动，
+            海角hijiao社区都为你保留了位置。
+          </p>
+        </div>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="openJoin">申请加入</button>
+          <button class="btn btn-ghost" id="openReport">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海角hijiao社区</h3>
+        <p style="font-size:.9rem;">
+          一个以真诚交流与内容共建为核心的线上社区。我们记录成员成长，也记录每一次认真讨论。
+        </p>
+      </div>
+      <div>
+        <h3>社区栏目</h3>
+        <ul>
+          <li><a href="#intro">社区概况</a></li>
+          <li><a href="#features">社区特色</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#timeline">成长历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">申请加入</a></li>
+          <li><a href="#voices">成员之声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>站点维护：海角hijiao社区编辑组</li>
+          <li>内容更新：每周固定更新</li>
+          <li>反馈通道：见页面底部按钮</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角hijiao社区 保留所有权利</span>
+      <span>本页内容用于展示海角hijiao社区的品牌信息与社区动态</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="memberTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="memberClose" aria-label="关闭成员信息">✕</button>
+    <h3 id="memberTitle">成员信息</h3>
+    <p id="memberBody" style="color:var(--ink-2);"></p>
+  </div>
+</div>
+
+<dialog id="joinDialog">
+  <h3>申请加入海角hijiao社区</h3>
+  <form method="dialog" id="joinForm" novalidate>
+    <div class="field">
+      <label for="jname">昵称</label>
+      <input id="jname" name="nickname" type="text" placeholder="请输入你希望展示的昵称">
+    </div>
+    <div class="field">
+      <label for="jmail">联系方式</label>
+      <input id="jmail" name="contact" type="text" placeholder="邮箱或站内联系方式">
+    </div>
+    <div class="field">
+      <label for="jtopic">感兴趣的话题</label>
+      <textarea id="jtopic" name="topics" rows="3" placeholder="例如：日常观察、公益协作、技术话题"></textarea>
+    </div>
+    <p class="err" id="joinErr" role="alert"></p>
+    <div class="cta-row">
+      <button type="submit" class="btn btn-primary btn-block">提交申请</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="reportDialog">
+  <h3>问题反馈</h3>
+  <form method="dialog" id="reportForm" novalidate>
+    <div class="field">
+      <label for="rtext">反馈内容</label>
+      <textarea id="rtext" name="content" rows="4" placeholder="请描述你遇到的问题或建议"></textarea>
+    </div>
+    <p class="err" id="reportErr" role="alert"></p>
+    <div class="cta-row">
+      <button type="submit" class="btn btn-primary">提交反馈</button>
+      <button type="button" class="btn btn-ghost" id="reportCancel">取消</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function () {
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function () {
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainnav.querySelectorAll('a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 动态筛选与搜索 ---------- */
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('newsSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    newsItems.forEach(function (item) {
+      var cat = item.getAttribute('data-cat');
+      var text = item.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var visible = matchCat && matchKw;
+      item.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+      tab.setAttribute('aria-selected', 'true');
+      currentFilter = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function () {
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按“' + kw + '”筛选社区动态' : '已显示全部社区动态');
+  });
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      document.getElementById('searchBtn').click();
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 / 复制链接 ---------- */
+  document.getElementById('newsGrid').addEventListener('click', function (e) {
+    var btn = e.target.closest('.act');
+    if (!btn) return;
+
+    if (btn.classList.contains('like')) {
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if (btn.classList.contains('liked')) {
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + (base + 1);
+        showToast('已为这条动态点赞');
+      }
+      return;
+    }
+
+    if (btn.classList.contains('save')) {
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入我的收藏' : '已取消收藏');
+      return;
+    }
+
+    if (btn.classList.contains('copy')) {
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(function () {
+          showToast('链接已复制到剪贴板');
+        }).catch(function () {
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    }
+  });
+
+  /* ---------- 成员信息弹窗 ---------- */
+  var memberModal = document.getElementById('memberModal');
+  var memberTitle = document.getElementById('memberTitle');
+  var memberBody = document.getElementById('memberBody');
+  document.querySelectorAll('.avatar-info').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var data = (btn.getAttribute('data-member') || '|').split('|');
+      memberTitle.textContent = data[0] || '成员信息';
+      memberBody.textContent = data[1] || '';
+      memberModal.classList.add('show');
+      document.getElementById('memberClose').focus();
+    });
+  });
+  document.getElementById('memberClose').addEventListener('click', function () {
+    memberModal.classList.remove('show');
+  });
+  memberModal.addEventListener('click', function (e) {
+    if (e.target === memberModal) memberModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') memberModal.classList.remove('show');
+  });
+
+  /* ---------- 加入申请 / 反馈弹窗 ---------- */
+  var joinDialog = document.getElementById('joinDialog');
+  var reportDialog = document.getElementById('reportDialog');
+  document.getElementById('openJoin').addEventListener('click', function () {
+    document.getElementById('joinErr').textContent = '';
+    joinDialog.showModal();
+  });
+  document.getElementById('openReport').addEventListener('click', function () {
+    document.getElementById('reportErr').textContent = '';
+    reportDialog.showModal();
+  });
+  document.getElementById('reportCancel').addEventListener('click', function () {
+    reportDialog.close();
+  });
+
+  document.getElementById('joinForm').addEventListener('submit', function (e) {
+    var name = document.getElementById('jname').value.trim();
+    var mail = document.getElementById('jmail').value.trim();
+    var err = document.getElementById('joinErr');
+    if (!name || !mail) {
+      e.preventDefault();
+      err.textContent = '请填写昵称和联系方式后再提交。';
+      return;
+    }
+    err.textContent = '';
+    showToast('申请已提交，社区将在五个工作日内回复');
+  });
+
+  document.getElementById('reportForm').addEventListener('submit', function (e) {
+    var text = document.getElementById('rtext').value.trim();
+    var err = document.getElementById('reportErr');
+    if (!text) {
+      e.preventDefault();
+      err.textContent = '请填写反馈内容后再提交。';
+      return;
+    }
+    err.textContent = '';
+    document.getElementById('rtext').value = '';
+    showToast('反馈已收到，感谢你帮助海角hijiao社区改进');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
